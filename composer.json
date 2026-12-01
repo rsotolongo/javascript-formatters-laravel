@@ -4,7 +4,7 @@
     "type": "library",
     "license": "MIT",
     "require": {
-        "php": "^8.4.1",
+        "php": "^8.3",
         "laravel/framework": "^13.0",
         "proqualex/javascript-formatters-core": "^0.1",
         "symfony/http-foundation": "^7.4 || ^8.0"

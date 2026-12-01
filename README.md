@@ -1,6 +1,6 @@
 # JavaScript Formatters for Laravel
 
-Middleware for Laravel 13, distributed under the [MIT license](LICENSE).
+Middleware for Laravel 13 on PHP 8.3+, distributed under the [MIT license](LICENSE).
 
 Install the published package with `composer require proqualex/javascript-formatters-laravel`. Composer installs the Core formatter as a dependency.
 
