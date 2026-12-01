@@ -12,8 +12,8 @@ For local development, add this path repository to the application's `composer.j
     "url": "../javascript-formatters/*",
     "options": {
         "versions": {
-            "proqualex/javascript-formatters-core": "0.1.0",
-            "proqualex/javascript-formatters-laravel": "0.1.0"
+            "proqualex/javascript-formatters-core": "0.2.0",
+            "proqualex/javascript-formatters-laravel": "0.2.0"
         }
     }
 }
