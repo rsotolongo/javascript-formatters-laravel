@@ -13,5 +13,6 @@
         "psr-4": {
             "ProQualEx\\JavaScriptFormatters\\Laravel\\": "src/"
         }
-    }
+    },
+    "version": "0.2.0"
 }
