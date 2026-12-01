@@ -1,6 +1,10 @@
 # JavaScript Formatters for Laravel
 
-Middleware for Laravel 13, distributed under the [MIT license](LICENSE). Add this path repository to the application's `composer.json`, adjusting the URL relative to that file.
+Middleware for Laravel 13, distributed under the [MIT license](LICENSE).
+
+Install the published package with `composer require proqualex/javascript-formatters-laravel`. Composer installs the Core formatter as a dependency.
+
+For local development, add this path repository to the application's `composer.json`, adjusting the URL relative to that file, then run the same command.
 
 ```json
 {
@@ -14,8 +18,6 @@ Middleware for Laravel 13, distributed under the [MIT license](LICENSE). Add thi
     }
 }
 ```
-
-Run `composer require proqualex/javascript-formatters-laravel:^0.1`. Composer installs the core formatter as a dependency.
 
 ```php
 use Illuminate\Support\Facades\Route;
